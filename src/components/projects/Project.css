@@ -1,0 +1,8 @@
+.project{
+    background-color: rgb(216, 216, 216);
+}
+
+.project h2{
+    font-size: 2rem;
+    color: var(--secondary);
+}
